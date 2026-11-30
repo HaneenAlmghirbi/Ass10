@@ -1,0 +1,23 @@
+TDD Stage: Refactor
+Start Time: 2026-11-30T21:30:19.571395
+End Time: 2026-11-30T21:30:19.572396
+Total Tests: 9
+Successful Tests: 9
+Failed Tests: 0
+Errors: 0
+
+Detailed Test Output:
+test_domain_without_dot (test_email_validator.TestEmailValidator.test_domain_without_dot) ... ok
+test_email_with_spaces (test_email_validator.TestEmailValidator.test_email_with_spaces) ... ok
+test_empty_email (test_email_validator.TestEmailValidator.test_empty_email) ... ok
+test_missing_at (test_email_validator.TestEmailValidator.test_missing_at) ... ok
+test_missing_domain (test_email_validator.TestEmailValidator.test_missing_domain) ... ok
+test_missing_local_part (test_email_validator.TestEmailValidator.test_missing_local_part) ... ok
+test_multiple_at (test_email_validator.TestEmailValidator.test_multiple_at) ... ok
+test_none_value (test_email_validator.TestEmailValidator.test_none_value) ... ok
+test_valid_email (test_email_validator.TestEmailValidator.test_valid_email) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

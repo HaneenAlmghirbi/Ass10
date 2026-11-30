@@ -1,0 +1,24 @@
+TDD Stage: Red
+Start Time: 2026-11-30T21:05:18.635169
+End Time: 2026-11-30T21:05:18.637295
+Total Tests: 1
+Successful Tests: 0
+Failed Tests: 1
+Errors: 0
+
+Detailed Test Output:
+test_valid_email (test_email_validator.TestEmailValidator.test_valid_email) ... FAIL
+
+======================================================================
+FAIL: test_valid_email (test_email_validator.TestEmailValidator.test_valid_email)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ACER\Ass10\test_email_validator.py", line 9, in test_valid_email
+    self.assertTrue(is_valid_email("patient@gmail.com"))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)
